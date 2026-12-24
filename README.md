@@ -1,5 +1,5 @@
 
-# Python Projects 🐍
+# Python Projects 
 
 A collection of Python projects built while learning Python
 from fundamentals to advanced concepts.
