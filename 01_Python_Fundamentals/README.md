@@ -75,7 +75,26 @@ A simple Python program that accepts two numbers from the user and compares them
 <img width="276" height="95" alt="image" src="https://github.com/user-attachments/assets/17ebe096-1ef3-4f4d-8ce3-4828785fa4e3" />
 <img width="280" height="95" alt="image" src="https://github.com/user-attachments/assets/5b8cf36a-4339-4f7e-92b7-9f530bf70a4e" />
 
+### 5. Even or Odd Checker
 
+**Description:**
+
+A simple Python program that accepts an integer from the user and determines whether the given number is even or odd using the modulus operator.
+
+**Concepts Practised:**
+- User input using `input()`
+- Type conversion using `int()`
+- Conditional statements (`if`, `else`)
+- Modulus operator (`%`)
+- Comparison operator (`==`)
+- F-strings for formatted output
+- Basic decision-making logic
+
+**Sample Output:**
+
+<img width="262" height="66" alt="image" src="https://github.com/user-attachments/assets/2bd4c467-1788-4573-bd40-255238f81b0e" />
+<img width="262" height="65" alt="image" src="https://github.com/user-attachments/assets/f66433ad-9060-4592-af76-157051810d8a" />
+<img width="270" height="67" alt="image" src="https://github.com/user-attachments/assets/e39d574d-8fc2-485e-9538-6d4998ce2520" />
 
 ## Learning Objective
 
