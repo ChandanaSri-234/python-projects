@@ -110,6 +110,16 @@ A Python-based Grade Calculator that accepts marks from the user and assigns a g
 <img width="576" height="65" alt="image" src="https://github.com/user-attachments/assets/080e0685-ef06-4894-8da0-eee61326f6eb" />
 <img width="567" height="65" alt="image" src="https://github.com/user-attachments/assets/decf94f8-20b2-44a8-b5f3-5761b7e4f76f" />
 
+### 7. Login Eligibility Checker
+
+**Description:**
+
+A simple Python-based Login Eligibility Checker that asks the user to enter a username and password. It verifies the entered credentials against predefined login details and displays an appropriate success or failure message based on the result.
+
+**Sample Output:**
+
+<img width="332" height="97" alt="image" src="https://github.com/user-attachments/assets/9fbfb3f7-fa6c-4a58-a544-16052825c267" />
+<img width="391" height="87" alt="image" src="https://github.com/user-attachments/assets/a97d22c4-a94b-4d2c-9b55-7d93fcad236d" />
 
 ## Learning Objective
 
