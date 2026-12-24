@@ -96,6 +96,19 @@ A simple Python program that accepts an integer from the user and determines whe
 <img width="262" height="65" alt="image" src="https://github.com/user-attachments/assets/f66433ad-9060-4592-af76-157051810d8a" />
 <img width="270" height="67" alt="image" src="https://github.com/user-attachments/assets/e39d574d-8fc2-485e-9538-6d4998ce2520" />
 
+### 6. Grade Calculator
+
+**Description:**
+
+A Python-based Grade Calculator that accepts marks from the user and assigns a grade based on the entered score. It also displays personalized feedback according to the grade, encouraging users to improve their performance.
+
+**Sample Output:**
+
+<img width="352" height="93" alt="image" src="https://github.com/user-attachments/assets/90ee6330-1532-49de-8e44-fdc219b28e46" />
+<img width="413" height="91" alt="image" src="https://github.com/user-attachments/assets/892181dd-de0e-419c-b88e-3f2f1397952b" />
+<img width="271" height="90" alt="image" src="https://github.com/user-attachments/assets/461f60b7-9936-43d7-93ad-36aae803b944" />
+
+
 ## Learning Objective
 
 These projects are part of my journey towards building a strong foundation in Python. I focus on understanding each concept, practising problem-solving, and gradually improving my coding skills through hands-on projects.
