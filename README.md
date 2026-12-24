@@ -8,6 +8,12 @@ from fundamentals to advanced concepts.
 
 ### 1. Python Fundamentals
 - Personal Introduction Generator
+- Age and Birth Year Calculator
+- Shopping Bill Calculator
+- Number Comparator
+- Even or Odd Checker
+- Grade Calculator
+- Login Eligibility Checker
 
 ### 2. Strings and Collections
 Coming soon...
