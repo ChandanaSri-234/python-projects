@@ -55,6 +55,23 @@ A simple Python-based Shopping Bill Calculator that takes the details of three p
 
 <img width="588" height="635" alt="image" src="https://github.com/user-attachments/assets/de5613b1-f053-4d29-951a-fe4ecc437858" />
 
+### 4. Number Comparator
+
+**Description:**
+
+A simple Python program that accepts two numbers from the user and compares them to determine which number is greater, smaller, or whether both numbers are equal.
+
+**Concepts Practised:**
+- User input using `input()`
+- Type conversion using `int()`
+- Conditional statements (`if`, `elif`, `else`)
+- Comparison operators (`>`, `<`, `==`)
+- F-strings for formatted output
+- Basic decision-making logic
+
+**Sample Output:**
+<img width="270" height="102" alt="image" src="https://github.com/user-attachments/assets/a76ced52-99c2-4e55-a6a5-7d7ec2277c11" />
+
 ## Learning Objective
 
 These projects are part of my journey towards building a strong foundation in Python. I focus on understanding each concept, practising problem-solving, and gradually improving my coding skills through hands-on projects.
