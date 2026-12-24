@@ -72,6 +72,10 @@ A simple Python program that accepts two numbers from the user and compares them
 **Sample Output:**
 
 <img width="270" height="102" alt="image" src="https://github.com/user-attachments/assets/a76ced52-99c2-4e55-a6a5-7d7ec2277c11" />
+<img width="276" height="95" alt="image" src="https://github.com/user-attachments/assets/17ebe096-1ef3-4f4d-8ce3-4828785fa4e3" />
+<img width="280" height="95" alt="image" src="https://github.com/user-attachments/assets/5b8cf36a-4339-4f7e-92b7-9f530bf70a4e" />
+
+
 
 ## Learning Objective
 
