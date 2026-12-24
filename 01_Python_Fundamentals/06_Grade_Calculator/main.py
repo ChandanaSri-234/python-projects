@@ -1,5 +1,10 @@
+# Grade Calculator
 print("\n=== Grade Calculator ===")
+
+# Get the marks from the user
 marks = int(input("Enter your marks (0-100): "))
+
+# Determine the grade based on the marks
 if marks < 0 or marks > 100:
     print("Invalid marks entered. Please enter a value between 0 and 100.")
 else:

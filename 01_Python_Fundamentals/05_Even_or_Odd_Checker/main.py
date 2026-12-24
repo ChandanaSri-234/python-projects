@@ -1,3 +1,4 @@
+# Even or Odd Checker
 print("\n=== Even or Odd Checker ===")
 num = int(input("Enter a number:"))
 if num % 2 == 0:

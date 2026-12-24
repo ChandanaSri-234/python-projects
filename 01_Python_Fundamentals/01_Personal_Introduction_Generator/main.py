@@ -1,7 +1,9 @@
+# Personal Introduction Generator
 name = input("Enter your name: ")
 age = int(input("Enter your age: "))
 city = input("Enter your city: ")
 hobbies = input("Enter your hobbies: ")
+# Generate the personal introduction
 print("\n--- Personal Introduction ---")
 print("\n")
 print(
