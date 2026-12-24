@@ -2,15 +2,15 @@ print("\n=== Grade Calculator ===")
 
 marks = int(input("Enter your marks (0-100): "))
 if marks >= 90:
-    grade = "A"
+        grade = "A"
 elif marks >= 80:
-    grade = "B"
-elif marks >= 70 or marks >= 60:
-    grade = "C"
-elif marks >= 50 or marks >= 36:
-    grade = "D"
+        grade = "B"
+elif marks >= 70:
+        grade = "C"
+elif marks >= 36:
+        grade = "D"
 else:
-    grade = "F"
+        grade = "F"
 
 print(f"Your grade is: {grade}")
 
