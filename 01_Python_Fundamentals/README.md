@@ -34,6 +34,7 @@ A simple Python program that asks the user to enter their age and calculates the
 - String formatting using f-strings
 
 **Sample Output:**
+
 <img width="221" height="47" alt="image" src="https://github.com/user-attachments/assets/59774dec-a718-48ae-999d-4048cf663779" />
 
 ## Learning Objective
