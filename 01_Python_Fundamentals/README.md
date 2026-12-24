@@ -118,7 +118,7 @@ A simple Python-based Login Eligibility Checker that asks the user to enter a us
 
 **Sample Output:**
 
-<img width="332" height="97" alt="image" src="https://github.com/user-attachments/assets/9fbfb3f7-fa6c-4a58-a544-16052825c267" />
+<img width="325" height="86" alt="image" src="https://github.com/user-attachments/assets/ce4ad1a7-c290-410e-b410-bb9536ef1ef1" />
 <img width="391" height="87" alt="image" src="https://github.com/user-attachments/assets/a97d22c4-a94b-4d2c-9b55-7d93fcad236d" />
 
 ## Learning Objective
