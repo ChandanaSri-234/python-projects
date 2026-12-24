@@ -19,8 +19,7 @@ A simple Python program that collects basic information from the user, such as n
 - String formatting using f-strings
 
 **Sample Output:**
-
-
+<img width="1417" height="281" alt="image" src="https://github.com/user-attachments/assets/1a5bf8ff-1377-45e6-b734-ca0796cda9f2" />
 
 ### 2. Age and Birth Year Calculator
 
@@ -35,7 +34,7 @@ A simple Python program that asks the user to enter their age and calculates the
 - String formatting using f-strings
 
 **Sample Output:**
-
+<img width="221" height="47" alt="image" src="https://github.com/user-attachments/assets/59774dec-a718-48ae-999d-4048cf663779" />
 
 ## Learning Objective
 
