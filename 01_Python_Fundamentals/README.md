@@ -70,6 +70,7 @@ A simple Python program that accepts two numbers from the user and compares them
 - Basic decision-making logic
 
 **Sample Output:**
+
 <img width="270" height="102" alt="image" src="https://github.com/user-attachments/assets/a76ced52-99c2-4e55-a6a5-7d7ec2277c11" />
 
 ## Learning Objective
