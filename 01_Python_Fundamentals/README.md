@@ -37,6 +37,23 @@ A simple Python program that asks the user to enter their age and calculates the
 
 <img width="221" height="47" alt="image" src="https://github.com/user-attachments/assets/59774dec-a718-48ae-999d-4048cf663779" />
 
+### 3. Shopping Bill Calculator
+
+**Description:**
+
+A simple Python-based Shopping Bill Calculator that takes the details of three purchased items, including item names, prices, and quantities. It calculates individual item totals, subtotal, tax, and the final bill amount.
+
+**Concepts Practised:**
+- User input using `input()`
+- Type conversion using `int()` and `float()`
+- Arithmetic operations
+- Variables and expressions
+- F-strings for formatted output
+- Basic calculations and formatted bill generation
+
+**Sample Output:**
+<img width="588" height="635" alt="image" src="https://github.com/user-attachments/assets/de5613b1-f053-4d29-951a-fe4ecc437858" />
+
 ## Learning Objective
 
 These projects are part of my journey towards building a strong foundation in Python. I focus on understanding each concept, practising problem-solving, and gradually improving my coding skills through hands-on projects.
