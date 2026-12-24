@@ -106,6 +106,7 @@ A Python-based Grade Calculator that accepts marks from the user and assigns a g
 
 <img width="352" height="93" alt="image" src="https://github.com/user-attachments/assets/90ee6330-1532-49de-8e44-fdc219b28e46" />
 <img width="271" height="90" alt="image" src="https://github.com/user-attachments/assets/461f60b7-9936-43d7-93ad-36aae803b944" />
+<img width="412" height="92" alt="image" src="https://github.com/user-attachments/assets/2a623b94-e448-4ba8-b351-50a9a7e3ec2b" />
 <img width="576" height="65" alt="image" src="https://github.com/user-attachments/assets/080e0685-ef06-4894-8da0-eee61326f6eb" />
 <img width="567" height="65" alt="image" src="https://github.com/user-attachments/assets/decf94f8-20b2-44a8-b5f3-5761b7e4f76f" />
 
