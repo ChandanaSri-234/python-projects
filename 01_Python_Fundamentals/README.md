@@ -52,6 +52,7 @@ A simple Python-based Shopping Bill Calculator that takes the details of three p
 - Basic calculations and formatted bill generation
 
 **Sample Output:**
+
 <img width="588" height="635" alt="image" src="https://github.com/user-attachments/assets/de5613b1-f053-4d29-951a-fe4ecc437858" />
 
 ## Learning Objective
