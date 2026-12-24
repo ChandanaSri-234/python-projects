@@ -12,12 +12,6 @@ The main goal is to strengthen programming logic, understand basic concepts, and
 
 A simple Python program that collects basic information from the user, such as name, age, city, and hobbies, and generates a personalized introduction.
 
-**Concepts Practised:**
-- `input()` and `print()`
-- Variables
-- Data types
-- String formatting using f-strings
-
 **Sample Output:**
 <img width="1417" height="281" alt="image" src="https://github.com/user-attachments/assets/1a5bf8ff-1377-45e6-b734-ca0796cda9f2" />
 
@@ -26,12 +20,6 @@ A simple Python program that collects basic information from the user, such as n
 **Description:**
 
 A simple Python program that asks the user to enter their age and calculates their approximate birth year using the current year.
-
-**Concepts Practised:**
-- User input
-- Variables
-- Arithmetic operations
-- String formatting using f-strings
 
 **Sample Output:**
 
@@ -43,14 +31,6 @@ A simple Python program that asks the user to enter their age and calculates the
 
 A simple Python-based Shopping Bill Calculator that takes the details of three purchased items, including item names, prices, and quantities. It calculates individual item totals, subtotal, tax, and the final bill amount.
 
-**Concepts Practised:**
-- User input using `input()`
-- Type conversion using `int()` and `float()`
-- Arithmetic operations
-- Variables and expressions
-- F-strings for formatted output
-- Basic calculations and formatted bill generation
-
 **Sample Output:**
 
 <img width="588" height="635" alt="image" src="https://github.com/user-attachments/assets/de5613b1-f053-4d29-951a-fe4ecc437858" />
@@ -60,14 +40,6 @@ A simple Python-based Shopping Bill Calculator that takes the details of three p
 **Description:**
 
 A simple Python program that accepts two numbers from the user and compares them to determine which number is greater, smaller, or whether both numbers are equal.
-
-**Concepts Practised:**
-- User input using `input()`
-- Type conversion using `int()`
-- Conditional statements (`if`, `elif`, `else`)
-- Comparison operators (`>`, `<`, `==`)
-- F-strings for formatted output
-- Basic decision-making logic
 
 **Sample Output:**
 
@@ -80,15 +52,6 @@ A simple Python program that accepts two numbers from the user and compares them
 **Description:**
 
 A simple Python program that accepts an integer from the user and determines whether the given number is even or odd using the modulus operator.
-
-**Concepts Practised:**
-- User input using `input()`
-- Type conversion using `int()`
-- Conditional statements (`if`, `else`)
-- Modulus operator (`%`)
-- Comparison operator (`==`)
-- F-strings for formatted output
-- Basic decision-making logic
 
 **Sample Output:**
 
@@ -121,8 +84,16 @@ A simple Python-based Login Eligibility Checker that asks the user to enter a us
 <img width="325" height="86" alt="image" src="https://github.com/user-attachments/assets/ce4ad1a7-c290-410e-b410-bb9536ef1ef1" />
 <img width="391" height="87" alt="image" src="https://github.com/user-attachments/assets/a97d22c4-a94b-4d2c-9b55-7d93fcad236d" />
 
-## Learning Objective
+## Key Learnings
 
-These projects are part of my journey towards building a strong foundation in Python. I focus on understanding each concept, practising problem-solving, and gradually improving my coding skills through hands-on projects.
+Through these beginner-friendly Python projects, I practised and strengthened the following concepts:
 
-More projects will be added as I progress through the Python learning roadmap.
+- **Python Basics:** Variables, comments, data types, and naming conventions.
+- **Input and Output:** Using `input()` and `print()` to interact with users.
+- **Type Conversion:** Converting user input using `int()` and `float()`.
+- **Operators:** Arithmetic, comparison, and logical operators.
+- **Conditional Statements:** Using `if`, `elif`, and `else` to make decisions.
+- **Logical Conditions:** Combining conditions using `and` and `or`.
+- **String Formatting:** Displaying dynamic output using f-strings.
+- **User Input Validation:** Checking inputs and handling invalid values.
+- **Basic Problem Solving:** Breaking simple problems into steps and implementing solutions using Python.
