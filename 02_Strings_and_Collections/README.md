@@ -18,3 +18,16 @@ A simple Python program that accepts a sentence from the user and calculates the
 <img width="446" height="92" alt="image" src="https://github.com/user-attachments/assets/5f4c1e91-3498-4945-840e-c87aa35beec9" />
 <img width="310" height="96" alt="image" src="https://github.com/user-attachments/assets/bba843b4-65d1-4341-a06d-6fcb9c260b5d" />
 
+### 2. Reverse Text Tool
+
+**Description:**
+
+A Python program that takes a string as input and displays its reverse. It uses string slicing techniques to manipulate and reverse text.
+
+**Sample Output:**
+
+<img width="401" height="85" alt="image" src="https://github.com/user-attachments/assets/568b165f-e7f6-480e-8282-8badcf272c4d" />
+<img width="275" height="87" alt="image" src="https://github.com/user-attachments/assets/3c000454-65f8-4798-9312-4587cae47e20" />
+<img width="277" height="87" alt="image" src="https://github.com/user-attachments/assets/e6650d78-bce3-4bf0-b732-851eb2a878a9" />
+
+
