@@ -40,3 +40,15 @@ A simple shopping list application that allows users to add, remove, and view it
 
 <img width="292" height="827" alt="image" src="https://github.com/user-attachments/assets/284f48a5-33ef-4c10-8a5e-da10620a8c45" />
 
+### 4. Student Marks Viewer
+
+**Description**
+
+A Python program that stores student marks using tuples and displays individual marks along with the highest and lowest scores. It demonstrates how to work with immutable collections.
+
+**Sample Output**
+
+<img width="337" height="832" alt="image" src="https://github.com/user-attachments/assets/7a9e7574-0367-4ee1-9aac-64f9eecf115c" />
+
+
+
