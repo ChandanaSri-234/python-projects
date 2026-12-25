@@ -30,4 +30,8 @@ A Python program that takes a string as input and displays its reverse. It uses 
 <img width="275" height="87" alt="image" src="https://github.com/user-attachments/assets/3c000454-65f8-4798-9312-4587cae47e20" />
 <img width="277" height="87" alt="image" src="https://github.com/user-attachments/assets/e6650d78-bce3-4bf0-b732-851eb2a878a9" />
 
+3. Shopping List Manager
+
+A simple shopping list application that allows users to add, remove, and view items. It uses Python lists and their built-in methods to manage shopping items.
+
 
