@@ -50,5 +50,14 @@ A Python program that stores student marks using tuples and displays individual 
 
 <img width="337" height="832" alt="image" src="https://github.com/user-attachments/assets/7a9e7574-0367-4ee1-9aac-64f9eecf115c" />
 
+### 5. Duplicate Remover
+
+**Description**
+
+A Python program that accepts multiple values and removes duplicate elements from the collection. It uses sets to maintain unique values.
+
+**Sample Output**
+
+<img width="757" height="107" alt="image" src="https://github.com/user-attachments/assets/04db2eb1-5a9d-46bb-a9e6-baad2b21c78d" />
 
 
