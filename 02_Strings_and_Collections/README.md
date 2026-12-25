@@ -13,6 +13,4 @@ The main goal is to understand how to store, access, modify, and manage data usi
 A simple Python program that accepts a sentence from the user and calculates the total number of words and characters. It uses string operations to analyse the entered text.
 
 **Sample Output:**
-![alt text](image.png)
-![alt text](image-1.png)
-![alt text](image-2.png)
+
