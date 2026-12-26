@@ -70,5 +70,18 @@ A simple contact management application that stores names and phone numbers. It 
 
 <img width="165" height="761" alt="image" src="https://github.com/user-attachments/assets/ae6fcc59-a5f1-4bcb-8477-3f648a19dce4" />
 
+### 7. Student Records
+
+**Description**
+
+A Python program that stores student information using nested dictionaries. It allows users to search for a student and display their corresponding details.
+
+**Sample Output**
+
+<img width="403" height="132" alt="image" src="https://github.com/user-attachments/assets/785c5b25-7406-42ff-b157-76cb77db674d" />
+<img width="402" height="132" alt="image" src="https://github.com/user-attachments/assets/f4b8e28b-a53b-4d4d-9f17-9af17f7cd217" />
+<img width="400" height="63" alt="image" src="https://github.com/user-attachments/assets/22a48ef8-e62a-4a10-a08f-242fe0ace110" />
+
+
 
 
