@@ -82,6 +82,30 @@ A Python program that stores student information using nested dictionaries. It a
 <img width="402" height="132" alt="image" src="https://github.com/user-attachments/assets/f4b8e28b-a53b-4d4d-9f17-9af17f7cd217" />
 <img width="400" height="63" alt="image" src="https://github.com/user-attachments/assets/22a48ef8-e62a-4a10-a08f-242fe0ace110" />
 
+### 8. Even Number Extractor
 
+**Description**
 
+A Python program that extracts even numbers from a given list using list comprehension. It demonstrates a concise way of creating filtered lists.
 
+**Sample Output**
+
+<img width="407" height="177" alt="image" src="https://github.com/user-attachments/assets/e1a76915-3c96-43d3-8883-b046d2cb27dd" />
+<img width="510" height="65" alt="image" src="https://github.com/user-attachments/assets/f30556f9-19a6-4e7c-83be-839a14c75b85" />
+<img width="407" height="153" alt="image" src="https://github.com/user-attachments/assets/2a4bf4cb-0941-4501-8604-8d4106bd20c8" />
+
+## Key Learnings
+
+Through these projects, I practised and strengthened the following concepts:
+
+- **String Manipulation:** Working with strings and performing different string operations.
+- **String Methods:** Using methods like `split()`, `strip()`, `lower()`, `upper()`.
+- **String Slicing:** Extracting and reversing portions of strings.
+- **Lists:** Creating, accessing, updating, and modifying lists.
+- **List Methods:** Using `append()`, `remove()`, `pop()`, `sort()`, and `insert()`.
+- **Tuples:** Understanding immutable sequences and accessing tuple elements.
+- **Sets:** Managing unique elements and removing duplicate values.
+- **Dictionaries:** Storing and accessing data using key-value pairs.
+- **Nested Data Structures:** Working with nested dictionaries and collections.
+- **List Comprehension:** Creating lists efficiently using concise expressions.
+- **Basic Data Management:** Organizing, searching, filtering, and modifying stored data.
