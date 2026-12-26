@@ -60,4 +60,15 @@ A Python program that accepts multiple values and removes duplicate elements fro
 
 <img width="757" height="107" alt="image" src="https://github.com/user-attachments/assets/04db2eb1-5a9d-46bb-a9e6-baad2b21c78d" />
 
+### 6. Contact Book
+
+**Description**
+
+A simple contact management application that stores names and phone numbers. It uses dictionaries to add, search, update, and delete contact information.
+
+**Sample Output**
+
+<img width="165" height="761" alt="image" src="https://github.com/user-attachments/assets/ae6fcc59-a5f1-4bcb-8477-3f648a19dce4" />
+
+
 
