@@ -2,18 +2,19 @@ print("\n===Even Number Extractor ===")
 
 num = []
 
-count = int(input("Enter the number of elements in the list : "))
+count_input = input("Enter the number of elements in the list : ")
 
-for i in range(count):
-    number = int(input(f"Enter element {i+1} : "))
-    num.append(number)
-print(f"List of numbers : {num}")
+if count_input.strip():
+    count = int(count_input)
 
-if len(num) == 0:
-    print("No numbers found in the list")
-    print("Please enter some numbers in the list to extract even numbers")
+    for i in range(count):
+        number = int(input(f"Enter element {i+1} : "))
+        num.append(number)
 
-if len(num) > 0:
+if not num:
+    print("No numbers found in the list. Please enter some numbers.")
+else:
+    print(f"List of numbers : {num}")
     even_num = []
     for i in num:
         if i % 2 == 0:
