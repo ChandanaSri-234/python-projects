@@ -41,6 +41,17 @@ A Python program that calculates Body Mass Index using the user's height and wei
 <img width="320" height="86" alt="image" src="https://github.com/user-attachments/assets/24b89c39-a4b1-499a-8529-8739fd560bed" />
 <img width="308" height="88" alt="image" src="https://github.com/user-attachments/assets/bafd4d29-de3f-40a9-bd13-e952dfb346a6" />
 
+### 4. Custom Greeting Generator
+
+**Description:**
+
+A simple Python program that generates personalized greetings based on user input. It demonstrates the use of default arguments and keyword arguments in functions.
+
+**Sample Output**
+
+<img width="315" height="175" alt="image" src="https://github.com/user-attachments/assets/7df8d8bf-96b9-4e12-925d-27fdbd4f2dd4" />
+
+
 
 
 
