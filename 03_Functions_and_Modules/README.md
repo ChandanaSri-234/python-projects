@@ -12,7 +12,22 @@ The main goal is to understand how to break programs into smaller functions, reu
 
 A simple calculator that performs arithmetic operations using separate Python functions. It demonstrates code reusability by dividing calculations into smaller functions.
 
+**Sample Output:**
+
 <img width="288" height="177" alt="image" src="https://github.com/user-attachments/assets/2d3aaa5e-2ff2-455c-873c-be28d0aba4b7" />
 <img width="285" height="178" alt="image" src="https://github.com/user-attachments/assets/c868fa24-083f-4e95-bfc0-f10b67d2c11d" />
 <img width="312" height="175" alt="image" src="https://github.com/user-attachments/assets/4f2da802-7c92-4b3d-ba9d-0d219f666595" />
 <img width="283" height="176" alt="image" src="https://github.com/user-attachments/assets/d73ca10b-6f22-452e-b6fc-fec4c7f9ef1c" />
+
+### 2. Temperature Converter
+
+**Description:**
+
+A Python program that converts temperatures between Celsius and Fahrenheit. It uses functions, parameters, and return statements to perform conversions.
+
+**Sample Output:**
+
+<img width="312" height="132" alt="image" src="https://github.com/user-attachments/assets/a700c687-a333-4122-958a-5989a5575a8b" />
+<img width="326" height="130" alt="image" src="https://github.com/user-attachments/assets/cfc05e70-6417-4b6d-88d2-bca9dc3f5cf8" />
+
+
