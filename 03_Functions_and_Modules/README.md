@@ -30,4 +30,17 @@ A Python program that converts temperatures between Celsius and Fahrenheit. It u
 <img width="312" height="132" alt="image" src="https://github.com/user-attachments/assets/a700c687-a333-4122-958a-5989a5575a8b" />
 <img width="326" height="130" alt="image" src="https://github.com/user-attachments/assets/cfc05e70-6417-4b6d-88d2-bca9dc3f5cf8" />
 
+### 3. BMI Calculator
+
+**Description:**
+
+A Python program that calculates Body Mass Index using the user's height and weight. It uses functions and mathematical operations to calculate and display the BMI result.
+
+**Sample Output**
+
+<img width="320" height="86" alt="image" src="https://github.com/user-attachments/assets/24b89c39-a4b1-499a-8529-8739fd560bed" />
+<img width="308" height="88" alt="image" src="https://github.com/user-attachments/assets/bafd4d29-de3f-40a9-bd13-e952dfb346a6" />
+
+
+
 
