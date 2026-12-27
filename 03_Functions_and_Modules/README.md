@@ -13,6 +13,6 @@ The main goal is to understand how to break programs into smaller functions, reu
 A simple calculator that performs arithmetic operations using separate Python functions. It demonstrates code reusability by dividing calculations into smaller functions.
 
 <img width="288" height="177" alt="image" src="https://github.com/user-attachments/assets/2d3aaa5e-2ff2-455c-873c-be28d0aba4b7" />
+<img width="285" height="178" alt="image" src="https://github.com/user-attachments/assets/c868fa24-083f-4e95-bfc0-f10b67d2c11d" />
 <img width="312" height="175" alt="image" src="https://github.com/user-attachments/assets/4f2da802-7c92-4b3d-ba9d-0d219f666595" />
 <img width="283" height="176" alt="image" src="https://github.com/user-attachments/assets/d73ca10b-6f22-452e-b6fc-fec4c7f9ef1c" />
-<img width="285" height="178" alt="image" src="https://github.com/user-attachments/assets/c868fa24-083f-4e95-bfc0-f10b67d2c11d" />
