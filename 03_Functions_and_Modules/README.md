@@ -51,6 +51,18 @@ A simple Python program that generates personalized greetings based on user inpu
 
 <img width="315" height="175" alt="image" src="https://github.com/user-attachments/assets/7df8d8bf-96b9-4e12-925d-27fdbd4f2dd4" />
 
+### 5. Simple Sorting Tool
+
+**Description:**
+
+A Python program that sorts a collection of names and numbers using built-in sorting functions. It demonstrates the use of lambda functions as custom sorting conditions.
+
+**Sample Output**
+
+<img width="353" height="115" alt="image" src="https://github.com/user-attachments/assets/4cf76c05-f3e7-4980-a810-8d45ed49b2ba" />
+
+
+
 
 
 
