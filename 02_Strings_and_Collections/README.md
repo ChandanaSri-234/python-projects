@@ -102,7 +102,7 @@ Through these projects, I practised and strengthened the following concepts:
 - **String Methods:** Using methods like `split()`, `strip()`, `lower()`, `upper()`.
 - **String Slicing:** Extracting and reversing portions of strings.
 - **Lists:** Creating, accessing, updating, and modifying lists.
-- **List Methods:** Using `append()`, `remove()`, `pop()`, `sort()`, and `insert()`.
+- **List Methods:** Using `append()`, `remove()`, `pop()`, and `insert()`.
 - **Tuples:** Understanding immutable sequences and accessing tuple elements.
 - **Sets:** Managing unique elements and removing duplicate values.
 - **Dictionaries:** Storing and accessing data using key-value pairs.
