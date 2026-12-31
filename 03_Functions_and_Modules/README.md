@@ -71,6 +71,21 @@ A Python program that combines student names and marks, filters students based o
 
 <img width="571" height="177" alt="image" src="https://github.com/user-attachments/assets/5437478f-16ee-4111-984a-78c5fe9d422c" />
 
+### 7. Factorial Calculator
+
+**Description**
+
+A Python program that calculates the factorial of a given number using recursion. It demonstrates how a function can call itself to solve a problem.
+
+**Sample Output**
+
+<img width="407" height="67" alt="image" src="https://github.com/user-attachments/assets/621a019c-8a09-4890-b873-1790014a1025" />
+<img width="407" height="62" alt="image" src="https://github.com/user-attachments/assets/dd97375c-06bb-4cfd-b781-d40722b0e58f" />
+<img width="412" height="63" alt="image" src="https://github.com/user-attachments/assets/b740dda0-502e-48bd-b688-1baa593b8eb0" />
+<img width="422" height="67" alt="image" src="https://github.com/user-attachments/assets/6482329b-b704-44fa-8686-ce5a84c56094" />
+
+
+
 
 
 
