@@ -61,6 +61,15 @@ A Python program that sorts a collection of names and numbers using built-in sor
 
 <img width="353" height="115" alt="image" src="https://github.com/user-attachments/assets/4cf76c05-f3e7-4980-a810-8d45ed49b2ba" />
 
+### 6. Marks Filter
+
+**Description**
+
+A Python program that combines student names and marks, filters students based on their scores, and displays the results. It uses built-in functions such as map(), filter(), and zip().
+
+**Sample Output**
+
+<img width="571" height="177" alt="image" src="https://github.com/user-attachments/assets/5437478f-16ee-4111-984a-78c5fe9d422c" />
 
 
 
