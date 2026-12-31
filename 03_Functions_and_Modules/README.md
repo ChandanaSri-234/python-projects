@@ -84,6 +84,33 @@ A Python program that calculates the factorial of a given number using recursion
 <img width="412" height="63" alt="image" src="https://github.com/user-attachments/assets/b740dda0-502e-48bd-b688-1baa593b8eb0" />
 <img width="422" height="67" alt="image" src="https://github.com/user-attachments/assets/6482329b-b704-44fa-8686-ce5a84c56094" />
 
+### 8. Random Password Generator
+
+**Description**
+
+A Python program that generates random passwords using letters, numbers, and special characters. It uses Python modules such as random and string to create passwords.
+
+**Sample Output**
+
+<img width="372" height="70" alt="image" src="https://github.com/user-attachments/assets/9c20285a-2c88-4403-b12f-c1e35b0284b2" />
+<img width="365" height="67" alt="image" src="https://github.com/user-attachments/assets/57f541bb-10be-4a9e-82b7-201111eabe5d" />
+
+## Key Learnings
+
+Through these projects, I practised and strengthened the following concepts:
+
+- **Functions:** Creating reusable blocks of code using `def`.
+- **Parameters and Arguments:** Passing information to functions.
+- **Return Statements:** Returning calculated values from functions.
+- **Default Arguments:** Defining default values for function parameters.
+- **Keyword Arguments:** Passing arguments using parameter names.
+- **Variable Scope:** Understanding local and global variables.
+- **Lambda Functions:** Creating small anonymous functions.
+- **Built-in Functions:** Using functions like `map()`, `filter()`, and `zip()`.
+- **Recursion:** Solving problems by calling functions within themselves.
+- **Modules:** Organizing Python code into separate files.
+- **Import Statements:** Importing built-in and custom modules.
+- **Code Reusability:** Breaking programs into smaller, reusable functions.
 
 
 
