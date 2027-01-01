@@ -27,3 +27,15 @@ A Python program that reads and displays the contents of a saved text file. It a
 
 <img width="918" height="121" alt="image" src="https://github.com/user-attachments/assets/28b53951-3a7e-4826-bf23-0b5fb1d173c0" />
 <img width="158" height="87" alt="image" src="https://github.com/user-attachments/assets/ef681ff7-f1e1-4bca-8857-3bbfff61a71f" />
+
+### 3. Expense Logger
+
+**Description**
+
+A simple expense tracking program that records expense descriptions and amounts in a file. It allows users to save expense details and calculate the total expenses.
+
+**Sample Output:**
+
+<img width="338" height="235" alt="image" src="https://github.com/user-attachments/assets/3524077a-3808-494f-a26d-cd8a0644204b" />
+<img width="480" height="102" alt="image" src="https://github.com/user-attachments/assets/445c6c90-2673-445a-85be-67d958ed3d9e" />
+
