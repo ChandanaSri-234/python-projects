@@ -10,4 +10,6 @@ print(func(name = "priya"))
 print(func(greet = "Hello", name = "Latha"))
 print(func(name = "Pallavi",greet = "Good Morning"))
 print(func("Hey",name = "Ravi"))
-print(func(name = "Ravi","Hey")) 
+# error because positional argument follows keyword argument
+  # print(func(name = "Ravi","Hey")) 
+ 
