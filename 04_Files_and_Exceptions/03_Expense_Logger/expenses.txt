@@ -1,0 +1,4 @@
+Book: 30.00
+Scale: 5.00
+Stick File: 15.00
+Pen: 5.00
